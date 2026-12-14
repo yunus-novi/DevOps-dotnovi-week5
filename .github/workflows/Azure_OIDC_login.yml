@@ -21,4 +21,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build Docker image
-        run: docker build -t dotnovi:v1 .
+        run: docker build -t ghcr.io/yunus-novi/dotnovi:v1 .
+
+      - name: Push Docker image
+        run: docker push ghcr.io/yunus-novi/dotnovi:v1
